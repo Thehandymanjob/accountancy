@@ -13,4 +13,4 @@
 
 - **R13 وضعیت انتشار:** PR #16 ادغام شد؛ Version Authority Gate و GitHub Pages Deploy هر دو PASS. نسخه Production منتشر شده است؛ تأیید نهایی iPhone Safari در خود Production باقی مانده.
 
-- **R14:** Six Settings shortcuts and one User Guide; legacy Language/Help panels removed; contextual Help checkbox and safe opt-in runtime added; 11 guide paths corrected. Preview R93 user-approved; Production Gate/Pages pending.
+- **R14:** Six Settings shortcuts and one User Guide; legacy Language/Help panels removed; contextual Help checkbox and safe opt-in runtime added; 11 guide paths corrected. Production PR #18 merged; Version Authority Gate and Pages deployment PASS; live Production iPhone Safari verification pending.

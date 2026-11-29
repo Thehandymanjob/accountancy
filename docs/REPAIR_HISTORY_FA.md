@@ -114,3 +114,12 @@
 - **Preserved:** Production title, Production-specific storage engine and IndexedDB identity, all existing 22 runtime asset pins except the updated index pin; no Preview banner or Preview database identity. No financial data, customer, invoice, project, backup, restore, reset, migration or database operation is changed.
 - **Additional reference files:** The 11 language guide documents are added from the approved Preview R93 source. Punjabi (PA) still contains Urdu-script sections and is not represented as fully validated Punjabi.
 - **Production status:** Candidate prepared on the existing promotion branch; Version Authority Gate, PR merge and Pages deployment pending. Live Production iPhone Safari verification will remain pending after deployment.
+
+
+#### نتیجه نهایی انتشار Production R14 — 2026-11-29
+- PR #18 با موفقیت در Production main ادغام شد؛ merge commit: `5cf28ceb1082472832337f9f8f5518471c2d114b`.
+- Version Authority Gate پس از ادغام PASS شد؛ run [46275770471](https://github.com/Thehandymanjob/accountancy/actions/runs/46275770471).
+- GitHub Pages Build، Deploy و Report Build Status همگی PASS شدند؛ run [46275769910](https://github.com/Thehandymanjob/accountancy/actions/runs/46275769910).
+- Build ID: `THA-273-R11-MAIN-20261129-R14`؛ آدرس Production: https://thehandymanjob.github.io/accountancy/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R14.
+- ۲۴ فایل runtime در Manifest ثبت شده‌اند؛ هویت Production و SHA موتور IndexedDB بدون تغییر است. هیچ داده مالی یا Backup/Restore/Reset تغییر نکرده است.
+- وضعیت: **Deployed to Production — awaiting live iPhone Safari verification**. انتشار Pages به‌تنهایی جایگزین آزمایش واقعی مرورگر نیست.

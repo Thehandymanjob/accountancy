@@ -454,21 +454,32 @@
         "result": "approved",
         "details": "User explicitly wrote: تایید میکنم به پروداکشنن منتقل کن"
       },
-      "productionPromotionStatus": "candidate prepared on existing promotion branch; awaiting Production Gate, PR merge and Pages deployment",
-      "productionPullRequestUrl": "pending",
-      "productionCommitSha": "pending",
+      "productionPromotionStatus": "deployed to Production R14 — Version Authority Gate PASS; GitHub Pages deployment PASS; awaiting live Production iPhone Safari verification",
+      "productionPullRequestUrl": "https://github.com/Thehandymanjob/accountancy/pull/18",
+      "productionCommitSha": "5cf28ceb1082472832337f9f8f5518471c2d114b",
       "productionBuildId": "THA-273-R11-MAIN-20261129-R14",
       "productionCanonicalUrl": "https://thehandymanjob.github.io/accountancy/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R14",
       "productionSafariTest": {
         "result": "pending",
-        "details": "Awaiting user verification on live Production R14 after Pages deployment."
+        "details": "Pages deployment succeeded. Awaiting user's live Production iPhone Safari verification of Settings cards, User Guide and contextual Help checkbox."
       },
       "exclusions": [
         "Production IndexedDB identity and storage engine SHA ecba6aff372f4a47e02100a0a7d00db0c455d4b7 retained.",
         "No financial data, records, customers, invoices, projects, IDs, sequences, backups, imports, restores, resets or migrations changed.",
         "No Preview banner, Preview canonical URL or Preview database identity copied.",
         "Punjabi (PA) reference still contains Urdu-script sections and is not certified as full Punjabi."
-      ]
+      ],
+      "productionVersionAuthorityGate": {
+        "result": "PASS",
+        "runId": "46275770471",
+        "url": "https://github.com/Thehandymanjob/accountancy/actions/runs/46275770471"
+      },
+      "productionPagesDeployment": {
+        "result": "PASS",
+        "runId": "46275769910",
+        "url": "https://github.com/Thehandymanjob/accountancy/actions/runs/46275769910",
+        "details": "Build, deploy and report-build-status jobs all completed successfully on Production main merge commit."
+      }
     }
   ]
 }
