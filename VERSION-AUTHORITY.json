@@ -362,21 +362,28 @@
         "mergeCommitSha": "1425f44bc00a87973546407ee3b752a9280e47a3",
         "pullRequestNumber": 137
       },
-      "productionPullRequestNumber": "pending",
-      "productionPullRequestUrl": "pending",
-      "productionCommitSha": "pending",
+      "productionPullRequestNumber": 16,
+      "productionPullRequestUrl": "https://github.com/Thehandymanjob/accountancy/pull/16",
+      "productionCommitSha": "ea51043b74332879127c3cc7c0c5e75594448e89",
       "versionAuthorityGate": {
-        "result": "pending"
+        "result": "PASS",
+        "runId": "46257768742",
+        "url": "https://github.com/Thehandymanjob/accountancy/actions/runs/46257768742",
+        "details": "Post-merge Production Gate passed on main merge commit ea51043b74332879127c3cc7c0c5e75594448e89; all 22 pinned Production runtime assets validated."
       },
       "staticChecks": {
         "result": "PASS",
         "details": "R13 Build ID and canonical URL embedded; 12-chapter renderer and 11 guide language options present; R92 chapter marker/number/title and LTR isolation present; production repository identity retained; no Preview banner; Production storage/runtime asset pins unchanged."
       },
       "productionPagesDeployment": {
-        "result": "pending"
+        "result": "PASS",
+        "runId": "46257768598",
+        "url": "https://github.com/Thehandymanjob/accountancy/actions/runs/46257768598",
+        "details": "Production GitHub Pages build, report-build-status and deploy jobs completed successfully on merge commit ea51043b74332879127c3cc7c0c5e75594448e89."
       },
       "productionSafariTest": {
-        "result": "pending after deployment"
+        "result": "pending user verification",
+        "details": "R13 deployed. User must verify Settings > User Guide, English and Persian chapter rendering, mixed English/Persian text, chapter expand/collapse, and that the main application interface remains English. No accounting data should be entered during this visual check."
       },
       "userSafariTestPreview": {
         "result": "PASS",
@@ -386,7 +393,7 @@
         "result": "approved",
         "details": "User explicitly authorized publication to Production after confirming Preview R92 works in iPhone Safari."
       },
-      "productionPromotionStatus": "candidate prepared; awaiting Production Gate and deployment",
+      "productionPromotionStatus": "deployed to Production R13 — awaiting live Production iPhone Safari verification",
       "exclusions": [
         "No Preview banner, Preview canonical URL, Preview IndexedDB identity or Preview-only help runtime/content assets copied.",
         "Production IndexedDB identity, storage engine, schema, data records, IDs, invoice sequences, backup, import, reset, restore and migration paths unchanged.",
