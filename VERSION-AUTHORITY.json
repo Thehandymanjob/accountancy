@@ -6,9 +6,9 @@
   "app": {
     "path": "v273-isolated-test/r11-income-prefix-repair-20261114/index.html",
     "version": "273",
-    "buildId": "THA-273-R11-MAIN-20261126-R12",
-    "canonicalUrl": "https://thehandymanjob.github.io/accountancy/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R12",
-    "indexBlobSha": "276daab3f1c597728a8c8eb4e846547582281012",
+    "buildId": "THA-273-R11-MAIN-20261129-R13",
+    "canonicalUrl": "https://thehandymanjob.github.io/accountancy/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R13",
+    "indexBlobSha": "114cf3dbb7e7a079ba5fc593a7d7db64b0d3dee6",
     "approvedBaseCommitSha": "8f2d8bcc89c710454c427ed17aef9fb047aa33cd",
     "files": {
       "v273-isolated-test/v264-fresh/app-storage-v264.js": "821097eb15cc5bfd4d3be658699873b11de40f4d",
@@ -30,7 +30,7 @@
       "v273-isolated-test/r11-income-prefix-repair-20261114/icon-192.png": "872877c34456a6c7cf9e25d178904463e1a9437b",
       "v273-isolated-test/r11-income-prefix-repair-20261114/icon-512.png": "aa5e3a983a37942d5541220d8179d8e96eeb57d2",
       "v273-isolated-test/r11-income-prefix-repair-20261114/v264-ui-domain-gateway.js": "f1603e78d79192ea95f90fad6f859fcd7d369ef5",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/index.html": "276daab3f1c597728a8c8eb4e846547582281012",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/index.html": "114cf3dbb7e7a079ba5fc593a7d7db64b0d3dee6",
       "v273-isolated-test/r11-income-prefix-repair-20261114/v273-legacy-reset.js": "9aa442e38737c5aa5b974077c424fc0fab612462",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-print-engine.js": "4b41776ed9dfcd4112d9d67164679caba1ab0af0"
     }
@@ -343,6 +343,54 @@
         "No Production database identity, object-store schema, records, IDs, sequences, backup, import, restore, reset or migration changed.",
         "No Preview database identity, banner, Preview canonical URL or Preview-only runtime assets copied.",
         "Existing customExpenseCategories values remain supported; legacy unclassified categories remain available under Others."
+      ]
+    },
+    {
+      "changeId": "THA-2026-11-29-PRODUCTION-USER-GUIDE-001",
+      "dateStarted": "2026-11-29",
+      "purpose": "Promote the complete 12-chapter User Guide from Preview, including 11 guide languages and the user-verified R92 Persian/RTL mixed-direction repair, into Production while retaining the Production application shell, storage identity and accounting runtime.",
+      "changedFiles": [
+        "v273-isolated-test/r11-income-prefix-repair-20261114/index.html",
+        "VERSION-AUTHORITY.json",
+        "MAIN-RELEASE-HISTORY.md",
+        "docs/REPAIR_HISTORY_FA.md",
+        "docs/REPAIR_INDEX_FA.md"
+      ],
+      "previewSource": {
+        "repository": "Thehandymanjob/accountancy-r11-preview",
+        "buildId": "THA-273-R11-PREVIEW-20261129-R92",
+        "mergeCommitSha": "1425f44bc00a87973546407ee3b752a9280e47a3",
+        "pullRequestNumber": 137
+      },
+      "productionPullRequestNumber": "pending",
+      "productionPullRequestUrl": "pending",
+      "productionCommitSha": "pending",
+      "versionAuthorityGate": {
+        "result": "pending"
+      },
+      "staticChecks": {
+        "result": "PASS",
+        "details": "R13 Build ID and canonical URL embedded; 12-chapter renderer and 11 guide language options present; R92 chapter marker/number/title and LTR isolation present; production repository identity retained; no Preview banner; Production storage/runtime asset pins unchanged."
+      },
+      "productionPagesDeployment": {
+        "result": "pending"
+      },
+      "productionSafariTest": {
+        "result": "pending after deployment"
+      },
+      "userSafariTestPreview": {
+        "result": "PASS",
+        "details": "User confirmed on iPhone Safari that the Persian chapter headings, numbers, arrows and mixed English/Persian text now display correctly in Preview R92."
+      },
+      "userApproval": {
+        "result": "approved",
+        "details": "User explicitly authorized publication to Production after confirming Preview R92 works in iPhone Safari."
+      },
+      "productionPromotionStatus": "candidate prepared; awaiting Production Gate and deployment",
+      "exclusions": [
+        "No Preview banner, Preview canonical URL, Preview IndexedDB identity or Preview-only help runtime/content assets copied.",
+        "Production IndexedDB identity, storage engine, schema, data records, IDs, invoice sequences, backup, import, reset, restore and migration paths unchanged.",
+        "Production-specific runtime assets retained; only the Production index.html and its Version Authority pin are changed for this feature."
       ]
     }
   ]
