@@ -101,3 +101,5 @@
 - **Build هدف:** `THA-273-R11-MAIN-20261129-R13`؛ URL: `https://thehandymanjob.github.io/accountancy/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R13`.
 - **آزمون Preview:** PASS؛ کاربر تأیید کرد نمایش فارسی و ترکیب متن فارسی/انگلیسی در iPhone Safari درست است.
 - **وضعیت Production:** نامزد آماده PR؛ Gate و انتشار Pages و آزمون زنده Production هنوز pending هستند.
+
+- **نتیجه انتشار Production R13:** PR #16 ادغام شد؛ commit نهایی `ea51043b74332879127c3cc7c0c5e75594448e89`. Version Authority Gate پس از ادغام PASS (run `46257768742`) و GitHub Pages Build/Deploy/Report PASS (run `46257768598`). تمام ۲۲ فایل پین‌شده Production اعتبارسنجی شدند. تست زنده iPhone Safari روی Production هنوز منتظر تأیید کاربر است.
