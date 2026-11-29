@@ -154,3 +154,5 @@ This entry records the owner's explicit designation of the R11 application URL a
 - Preserves the Production app shell, repository identity, Production IndexedDB/storage assets, accounting logic and all existing records. No Preview banner, Preview URL, Preview database identity or Preview-only contextual-help assets are copied.
 - Build ID: `THA-273-R11-MAIN-20261129-R13`; canonical URL: `https://thehandymanjob.github.io/accountancy/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R13`.
 - Preview R92 iPhone Safari: PASS (user confirmed). Production PR, Gate, Pages deployment and live Production Safari test are pending.
+
+- Production R13 successfully merged and deployed: PR #16, merge commit `ea51043b74332879127c3cc7c0c5e75594448e89`; Version Authority Gate PASS (run `46257768742`); Pages deployment PASS (run `46257768598`). Production iPhone Safari verification remains pending.
