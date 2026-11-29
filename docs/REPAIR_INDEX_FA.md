@@ -12,3 +12,5 @@
 - **R13:** انتقال انتخابی راهنمای کامل ۱۲ فصلی و ۱۱ زبان، همراه با اصلاح دوجهته R92؛ فقط فایل index و Version Authority pin تغییر می‌کنند. Production Gate و انتشار Pages باید PASS شوند؛ آزمون زنده Production پس از انتشار لازم است.
 
 - **R13 وضعیت انتشار:** PR #16 ادغام شد؛ Version Authority Gate و GitHub Pages Deploy هر دو PASS. نسخه Production منتشر شده است؛ تأیید نهایی iPhone Safari در خود Production باقی مانده.
+
+- **R14:** Six Settings shortcuts and one User Guide; legacy Language/Help panels removed; contextual Help checkbox and safe opt-in runtime added; 11 guide paths corrected. Preview R93 user-approved; Production Gate/Pages pending.
