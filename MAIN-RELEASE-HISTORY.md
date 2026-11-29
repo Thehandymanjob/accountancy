@@ -147,3 +147,10 @@ This entry records the owner's explicit designation of the R11 application URL a
 - **Release identity:** Build ID `THA-273-R11-MAIN-20261126-R12`; canonical URL unchanged.
 - **Deployment evidence:** Version Authority Gate PASS (run `45895684701`); GitHub Pages deployment PASS (run `45895684139`).
 - **Scope:** This is a verification-record update only. No application code, Build ID, runtime asset pin, database identity, schema, record, ID, sequence or user data was changed.
+
+
+## R13 — Production User Guide promotion (candidate)
+- Promotes the complete 12-chapter User Guide, its 11 language options, and the user-verified R92 Persian/RTL chapter-heading and mixed English/Persian text fix.
+- Preserves the Production app shell, repository identity, Production IndexedDB/storage assets, accounting logic and all existing records. No Preview banner, Preview URL, Preview database identity or Preview-only contextual-help assets are copied.
+- Build ID: `THA-273-R11-MAIN-20261129-R13`; canonical URL: `https://thehandymanjob.github.io/accountancy/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R13`.
+- Preview R92 iPhone Safari: PASS (user confirmed). Production PR, Gate, Pages deployment and live Production Safari test are pending.
