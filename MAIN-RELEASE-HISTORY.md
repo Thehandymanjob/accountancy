@@ -156,3 +156,12 @@ This entry records the owner's explicit designation of the R11 application URL a
 - Preview R92 iPhone Safari: PASS (user confirmed). Production PR, Gate, Pages deployment and live Production Safari test are pending.
 
 - Production R13 successfully merged and deployed: PR #16, merge commit `ea51043b74332879127c3cc7c0c5e75594448e89`; Version Authority Gate PASS (run `46257768742`); Pages deployment PASS (run `46257768598`). Production iPhone Safari verification remains pending.
+
+
+## Production R14 — Settings and User Guide alignment (2026-11-29)
+
+- **Source:** Preview R93, PR #139, merge `86f2c54272d5a7bf5e5f2ce9312e8b75a93f49a9`; Preview Gate and Pages PASS; user approved Production promotion after Preview Safari verification.
+- **Changes:** Six Settings shortcuts only; one User Guide; remove legacy Language and Help panels; add contextual Help checkbox with R72 safe opt-in runtime and R48 content bundle; correct the guide navigation path in all 11 languages.
+- **Build:** `THA-273-R11-MAIN-20261129-R14`; URL: https://thehandymanjob.github.io/accountancy/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R14.
+- **Production preservation:** Production shell, title, canonical repository identity, Production IndexedDB identity and storage engine retained. No financial records, IDs, sequences, backups, imports, restores, resets or migrations changed. No Preview banner or Preview DB identity copied.
+- **Status:** Candidate prepared; Production Gate, merge and Pages deployment pending. Live Production iPhone Safari verification remains pending after deployment.

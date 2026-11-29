@@ -103,3 +103,14 @@
 - **وضعیت Production:** نامزد آماده PR؛ Gate و انتشار Pages و آزمون زنده Production هنوز pending هستند.
 
 - **نتیجه انتشار Production R13:** PR #16 ادغام شد؛ commit نهایی `ea51043b74332879127c3cc7c0c5e75594448e89`. Version Authority Gate پس از ادغام PASS (run `46257768742`) و GitHub Pages Build/Deploy/Report PASS (run `46257768598`). تمام ۲۲ فایل پین‌شده Production اعتبارسنجی شدند. تست زنده iPhone Safari روی Production هنوز منتظر تأیید کاربر است.
+
+
+## R14 — Settings / User Guide alignment and contextual Help (2026-11-29)
+
+- **Source:** Preview R93, PR #139, merge commit `86f2c54272d5a7bf5e5f2ce9312e8b75a93f49a9`; Preview Gate PASS (run `46258869808`) and Pages deployment PASS (run `46258869196`).
+- **User approval:** User supplied the Preview Settings screenshot and explicitly approved Production promotion after the Preview Safari verification step.
+- **Changes:** Replace the eight-card Settings list with the six approved shortcuts; remove the legacy Language and Help panels; keep one User Guide with the language selector, contextual-help checkbox, 12 chapters and Contact Us; load Help content bundle and safe opt-in runtime R48/R72; correct all 11 embedded guide paths from `Settings → Help` to `Settings → User Guide`.
+- **Production identity:** Build `THA-273-R11-MAIN-20261129-R14`; canonical URL remains on the Production repository and changes only to `?build=R14`.
+- **Preserved:** Production title, Production-specific storage engine and IndexedDB identity, all existing 22 runtime asset pins except the updated index pin; no Preview banner or Preview database identity. No financial data, customer, invoice, project, backup, restore, reset, migration or database operation is changed.
+- **Additional reference files:** The 11 language guide documents are added from the approved Preview R93 source. Punjabi (PA) still contains Urdu-script sections and is not represented as fully validated Punjabi.
+- **Production status:** Candidate prepared on the existing promotion branch; Version Authority Gate, PR merge and Pages deployment pending. Live Production iPhone Safari verification will remain pending after deployment.

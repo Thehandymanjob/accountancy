@@ -6,9 +6,9 @@
   "app": {
     "path": "v273-isolated-test/r11-income-prefix-repair-20261114/index.html",
     "version": "273",
-    "buildId": "THA-273-R11-MAIN-20261129-R13",
-    "canonicalUrl": "https://thehandymanjob.github.io/accountancy/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R13",
-    "indexBlobSha": "114cf3dbb7e7a079ba5fc593a7d7db64b0d3dee6",
+    "buildId": "THA-273-R11-MAIN-20261129-R14",
+    "canonicalUrl": "https://thehandymanjob.github.io/accountancy/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R14",
+    "indexBlobSha": "56a699749b52e95a3a6de85fede34163f281e375",
     "approvedBaseCommitSha": "8f2d8bcc89c710454c427ed17aef9fb047aa33cd",
     "files": {
       "v273-isolated-test/v264-fresh/app-storage-v264.js": "821097eb15cc5bfd4d3be658699873b11de40f4d",
@@ -30,9 +30,11 @@
       "v273-isolated-test/r11-income-prefix-repair-20261114/icon-192.png": "872877c34456a6c7cf9e25d178904463e1a9437b",
       "v273-isolated-test/r11-income-prefix-repair-20261114/icon-512.png": "aa5e3a983a37942d5541220d8179d8e96eeb57d2",
       "v273-isolated-test/r11-income-prefix-repair-20261114/v264-ui-domain-gateway.js": "f1603e78d79192ea95f90fad6f859fcd7d369ef5",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/index.html": "114cf3dbb7e7a079ba5fc593a7d7db64b0d3dee6",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/index.html": "56a699749b52e95a3a6de85fede34163f281e375",
       "v273-isolated-test/r11-income-prefix-repair-20261114/v273-legacy-reset.js": "9aa442e38737c5aa5b974077c424fc0fab612462",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-print-engine.js": "4b41776ed9dfcd4112d9d67164679caba1ab0af0"
+      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-print-engine.js": "4b41776ed9dfcd4112d9d67164679caba1ab0af0",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-content-v1.js": "b92d68bfbade3857a603702d07e6ca0a23ccfff9",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-runtime-v1.js": "b0fc45c504a839b8e685c8093b721e93475e5a54"
     }
   },
   "rules": {
@@ -398,6 +400,74 @@
         "No Preview banner, Preview canonical URL, Preview IndexedDB identity or Preview-only help runtime/content assets copied.",
         "Production IndexedDB identity, storage engine, schema, data records, IDs, invoice sequences, backup, import, reset, restore and migration paths unchanged.",
         "Production-specific runtime assets retained; only the Production index.html and its Version Authority pin are changed for this feature."
+      ]
+    },
+    {
+      "changeId": "THA-2026-11-29-SETTINGS-USER-GUIDE-TOGGLE-001",
+      "dateStarted": "2026-11-29",
+      "purpose": "Align Production Settings with the approved Preview R93 layout, restore the contextual-help checkbox and safe opt-in runtime, and correct the User Guide path in all 11 languages.",
+      "changedFiles": [
+        "v273-isolated-test/r11-income-prefix-repair-20261114/index.html",
+        "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-content-v1.js",
+        "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-runtime-v1.js",
+        "docs/USER_GUIDE_AR.md",
+        "docs/USER_GUIDE_CKB.md",
+        "docs/USER_GUIDE_EN.md",
+        "docs/USER_GUIDE_FA.md",
+        "docs/USER_GUIDE_KMR.md",
+        "docs/USER_GUIDE_PA.md",
+        "docs/USER_GUIDE_PL.md",
+        "docs/USER_GUIDE_PRS.md",
+        "docs/USER_GUIDE_PS.md",
+        "docs/USER_GUIDE_TR.md",
+        "docs/USER_GUIDE_UR.md",
+        "VERSION-AUTHORITY.json",
+        "MAIN-RELEASE-HISTORY.md",
+        "docs/REPAIR_HISTORY_FA.md",
+        "docs/REPAIR_INDEX_FA.md"
+      ],
+      "previewDevelopmentCommitSha": "8468d0c0c28cf5f13edbd27ed046aab7c81c2390",
+      "previewPullRequestNumber": 139,
+      "previewPullRequestUrl": "https://github.com/Thehandymanjob/accountancy-r11-preview/pull/139",
+      "previewMergeCommitSha": "86f2c54272d5a7bf5e5f2ce9312e8b75a93f49a9",
+      "versionAuthorityGate": {
+        "result": "PASS",
+        "runId": "46258869808",
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46258869808",
+        "details": "Preview R93 post-merge Version Authority Gate validated all 24 pinned runtime assets."
+      },
+      "staticChecks": {
+        "result": "PASS",
+        "details": "Production candidate source checks: six Settings shortcut buttons; no legacy Language or Help panels; exactly one User Guide, language selector and contextual-help checkbox; 11 embedded Settings → User Guide path corrections; R14 Build ID and canonical URL match; Production title and storage script identity preserved; Help R48/R72 assets pinned. No Preview banner or Preview database identity copied."
+      },
+      "previewPagesDeployment": {
+        "result": "PASS",
+        "runId": "46258869196",
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46258869196",
+        "details": "Preview R93 Pages build, report and deployment passed."
+      },
+      "userSafariTest": {
+        "result": "PASS",
+        "details": "User supplied the Preview Settings screenshot and explicitly approved Production promotion after the Preview Safari verification step. The screenshot confirms the six-card Settings layout; individual checkbox interaction details were not separately itemized."
+      },
+      "userApproval": {
+        "result": "approved",
+        "details": "User explicitly wrote: تایید میکنم به پروداکشنن منتقل کن"
+      },
+      "productionPromotionStatus": "candidate prepared on existing promotion branch; awaiting Production Gate, PR merge and Pages deployment",
+      "productionPullRequestUrl": "pending",
+      "productionCommitSha": "pending",
+      "productionBuildId": "THA-273-R11-MAIN-20261129-R14",
+      "productionCanonicalUrl": "https://thehandymanjob.github.io/accountancy/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R14",
+      "productionSafariTest": {
+        "result": "pending",
+        "details": "Awaiting user verification on live Production R14 after Pages deployment."
+      },
+      "exclusions": [
+        "Production IndexedDB identity and storage engine SHA ecba6aff372f4a47e02100a0a7d00db0c455d4b7 retained.",
+        "No financial data, records, customers, invoices, projects, IDs, sequences, backups, imports, restores, resets or migrations changed.",
+        "No Preview banner, Preview canonical URL or Preview database identity copied.",
+        "Punjabi (PA) reference still contains Urdu-script sections and is not certified as full Punjabi."
       ]
     }
   ]
