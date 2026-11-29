@@ -10,3 +10,5 @@
 | Expenses categories are mixed together, a new category is not retained in its group, or a selected category such as Selco is not displayed | [PROD-EXP-CAT-001](./REPAIR_HISTORY_FA.md#prod-exp-cat-001--expense-category-groups-and-selected-category-display) | Four groups (Materials, Car Expenses, Tools, Others); Add New One per group; persist and return to same group; selected category label remains visible |
 
 - **R13:** انتقال انتخابی راهنمای کامل ۱۲ فصلی و ۱۱ زبان، همراه با اصلاح دوجهته R92؛ فقط فایل index و Version Authority pin تغییر می‌کنند. Production Gate و انتشار Pages باید PASS شوند؛ آزمون زنده Production پس از انتشار لازم است.
+
+- **R13 وضعیت انتشار:** PR #16 ادغام شد؛ Version Authority Gate و GitHub Pages Deploy هر دو PASS. نسخه Production منتشر شده است؛ تأیید نهایی iPhone Safari در خود Production باقی مانده.
