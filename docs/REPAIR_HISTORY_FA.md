@@ -90,3 +90,14 @@
 - **Production Version Authority Gate:** PASS — run [45895684701](https://github.com/Thehandymanjob/accountancy/actions/runs/45895684701).
 - **Production Pages deployment:** Pending.
 - **Production iPhone Safari verification:** Pending live R12 check.
+
+
+#### R13 — انتشار راهنمای کامل کاربر در Production (نامزد انتشار)
+
+- **تاریخ:** 2026-11-29
+- **منبع:** Preview build `THA-273-R11-PREVIEW-20261129-R92`، commit `1425f44bc00a87973546407ee3b752a9280e47a3`، PR #137.
+- **محتوا:** انتقال ۱۲ فصل کامل و ۱۱ زبان راهنما به Production؛ همراه با اصلاح R92 برای شماره و نشانگر مستقل فصل‌ها و ایزوله‌سازی متن انگلیسی در متن فارسی/راست‌به‌چپ.
+- **حفظ Production:** رابط اصلی انگلیسی و LTR باقی می‌ماند. شناسه و فایل‌های ذخیره‌سازی Production، IndexedDB، schema، سوابق مالی، مشتریان، فاکتورها، شماره‌گذاری، Backup/Restore و مسیرهای Reset تغییر نمی‌کنند. بنر و URL و هویت IndexedDB نسخه Preview منتقل نمی‌شوند.
+- **Build هدف:** `THA-273-R11-MAIN-20261129-R13`؛ URL: `https://thehandymanjob.github.io/accountancy/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R13`.
+- **آزمون Preview:** PASS؛ کاربر تأیید کرد نمایش فارسی و ترکیب متن فارسی/انگلیسی در iPhone Safari درست است.
+- **وضعیت Production:** نامزد آماده PR؛ Gate و انتشار Pages و آزمون زنده Production هنوز pending هستند.
